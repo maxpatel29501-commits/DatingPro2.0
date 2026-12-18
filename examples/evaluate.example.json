@@ -1,0 +1,12 @@
+{
+  "categories": {
+    "A": {"score": 75, "quality": 2},
+    "B": {"score": 75, "quality": 2},
+    "C": {"score": 50, "quality": 2},
+    "D": null,
+    "E": {"score": 75, "quality": 2}
+  },
+  "hard_gate": false,
+  "contradiction": false,
+  "incomplete": false
+}
